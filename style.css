@@ -89,3 +89,7 @@ code {
 
 
 
+/* keep post images inside the page */
+img {
+    max-width: 100%;
+}
