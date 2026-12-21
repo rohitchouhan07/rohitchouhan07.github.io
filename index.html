@@ -1,57 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Rohit Chouhan's website</title>
-<link rel='stylesheet' type='text/css' href='style.css'>
-<link rel="icon" type="image/x-icon" href="./pictures/favicon.ico">
-<meta charset="utf-8"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohit Chouhan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="pictures/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Rohit Chouhan's blog" href="rss.xml">
 </head>
 <body>
 
-<h1>Rohit Chouhan</h1>
-
-<div style="text-align:center;display:block;font-size:15px">
-      <a href="./index.html">Home |</a> 
-      <a href="./projects.html">Projects |</a> 
-      <a href="./links.html">Useful Links |</a> 
-      <a href="./contact.html">Contact |</a> 
-      <a href="./chords/chords.html">Chords |</a> 
-      <a href="./pictures/resume.pdf">Resume |</a> 
-      <a href="https://github.com/rohitchouhan07">Github</a>
+<header class="site">
+<div class="bar">
+<a class="name" href="index.html">Rohit Chouhan</a>
+<nav>
+<a href="blog.html">Blog</a>
+<a href="projects.html">Projects</a>
+<a href="chords/chords.html">Chords</a>
+<a href="contact.html">Contact</a>
+<a href="pictures/resume.pdf">Resume</a>
+<a href="https://github.com/rohitchouhan07">GitHub</a>
+</nav>
 </div>
-<br>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">Systems security &middot; Operating systems &middot; Rust</p>
+<h1>Rohit Chouhan</h1>
+<p class="lede">I am MS graduate from Stony Brook University, NY. My interest areas are systems security and operating systems. I am currently learning Rust programming language.</p>
+<p>I am on a lookout for Software Engineering roles starting ASAP. Please checkout my resume for more details.</p>
+<div class="actions">
+<a class="button primary" href="./pictures/resume.pdf">Resume</a>
+<a class="button" href="./projects.html">Projects</a>
+<a class="button" href="./blog.html">Blog</a>
+</div>
+</div>
+<img class="portrait" src="./pictures/profile.jpg" alt="my picture">
+</section>
+
 <h2>About me</h2>
-<hr/>
-<img style="float:right;display: block;margin-left: auto;margin-right: auto;width: 20%;height: 20%" src="./pictures/profile.jpg" alt="my picture">
-I am MS graduate from Stony Brook University, NY.
-My interest areas are systems security and operating systems. I am currently learning Rust programming language.
-<br>
-I am on a lookout for Software Engineering roles starting ASAP.
-Please checkout my resume for more details.
-<br>
-I am a Potterhead and spidey fan who also enjoy playing CSGO, rocket league, and other PC games. I also like reading books and listening
-to podcasts and music in the free time.
-<br>
-<br>
-<br>
+<p>I am a Potterhead and spidey fan who also enjoy playing CSGO, rocket league, and other PC games. I also like reading books and listening to podcasts and music in the free time.</p>
+
 <h2>Software I am currently using</h2>
-<hr/>
-<h4>Operating System</h4>
-I use Arch Linux with DWM as the window manager on my personal machine. DWM is an excellent tiling window manager and changes the way
-that you interact with your computer. I highly recommend DWM to everyone on Linux.
-It is far more efficient than a traditional desktop environment, and also
-looks very cool. :P
-<h4>Text editor and IDE</h4>
-Lately, I have been using Vim for almost everything. VScode is a good text editor too.
-I haven't felt the need to use an IDE with the languages and technology that I use.
+<div class="cards">
+<div class="card">
+<h3>Operating System</h3>
+<p>I use Arch Linux with DWM as the window manager on my personal machine. DWM is an excellent tiling window manager and changes the way that you interact with your computer. I highly recommend DWM to everyone on Linux. It is far more efficient than a traditional desktop environment, and also looks very cool. :P</p>
+</div>
+<div class="card">
+<h3>Text editor and IDE</h3>
+<p>Lately, I have been using Vim for almost everything. VScode is a good text editor too. I haven't felt the need to use an IDE with the languages and technology that I use.</p>
+</div>
+</div>
 
-<h3>I recommend having a quick look at the other links before leaving</h3>
+<p>I recommend having a quick look at the other links before leaving.</p>
 
-<footer style="font-size:14px;">
-    <a href="index.html"><img src="pictures/footer-home.svg" alt="Home" title="Return to main page"> HOME</a> &mdash;
-    <a href="contact.html"><img src="pictures/email.svg" alt="Contact" title="How to contact me"> CONTACT</a> &mdash;
-    <a href="blog.html"><img src="pictures/blog.svg" alt="Blog" title="Blog"> BLOG</a> 
+</main>
+
+<footer class="site">
+<div class="bar">
+<span>Rohit Chouhan</span>
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<a href="rss.xml">RSS</a>
+</nav>
+</div>
 </footer>
 
 </body>
-</html> 
+</html>

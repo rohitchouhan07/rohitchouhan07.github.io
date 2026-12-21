@@ -1,45 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Blog: music</title>
-<link rel='stylesheet' type='text/css' href='style.css'>
-<link rel="icon" type="image/x-icon" href="./pictures/favicon.ico">
-<meta charset="utf-8"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="pictures/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Rohit Chouhan's blog" href="rss.xml">
 </head>
 <body>
 
-<h1>My Blog: music</h1>
-<div style="text-align:center;display:block;font-size:15px">
-      <a href="./index.html">Home |</a> 
-      <a href="./projects.html">Projects |</a> 
-      <a href="./links.html">Useful Links |</a> 
-      <a href="./contact.html">Contact |</a> 
-      <a href="./chords/chords.html">Chords |</a> 
-      <a href="./pictures/resume.pdf">Resume |</a> 
-      <a href="https://github.com/rohitchouhan07">Github</a>
+<header class="site">
+<div class="bar">
+<a class="name" href="index.html">Rohit Chouhan</a>
+<nav>
+<a href="blog.html">Blog</a>
+<a href="projects.html">Projects</a>
+<a href="chords/chords.html">Chords</a>
+<a href="contact.html">Contact</a>
+<a href="pictures/resume.pdf">Resume</a>
+<a href="https://github.com/rohitchouhan07">GitHub</a>
+</nav>
 </div>
-<br>
-<h2>Posts on music</h2>
-<p><a href="blog.html">&larr; all posts</a></p>
+</header>
 
-<h3 id="less-is-more">Less is more!</h3>
-A couple of months ago I was at a mall exploring and buying some clothes. I walked into a record store and found music CD for
-"Soft" which is the newest album from one of my favorite artists LANY, I also bought Harry Styles's newest album "Kiss all
-the time, disco ocassionaly". started listening to them in my car; yes, my car has a CD player. I didn't realise that
-playing music from an app is a worse experience (generally), CDs are higher fidelity audio, they come with a cool album art,
-which tells story about the whole album. It also forces you to listen to the whole album instead of the top songs from an album.
-Also listening to the same songs on a loop made me pay attention to elements of the music that I never really knew were there.
-This made me realize that with so many choices, and so much options to choose from we are not really appreciating the finer
-things. There is a value to repetetion that we have forgotten because there is so much to consume. This bolstered my belief in
-"Less is more"
-<h4><small>November 7 2026 &mdash; <a href="blog-life.html">life</a>, <a href="blog-music.html">music</a></small></h4>
+<main>
+<header class="page-head">
+<h1>Posts on music</h1>
+</header>
 
-<footer style="font-size:14px;">
-    <a href="index.html"><img src="pictures/footer-home.svg" alt="Home" title="Return to main page"> HOME</a> &mdash;
-    <a href="contact.html"><img src="pictures/email.svg" alt="Contact" title="How to contact me"> CONTACT</a> &mdash;
-    <a href="blog.html"><img src="pictures/blog.svg" alt="Blog" title="Blog"> BLOG</a> 
-    &mdash; <a href="rss.xml"><img src="pictures/rss.svg" alt="RSS" title="Subscribe to my RSS feed for updates."> RSS</a>
+<nav class="topics">
+<a href="blog.html">all <span>32</span></a>
+<a href="blog-books.html">books <span>5</span></a>
+<a href="blog-covid.html">covid <span>3</span></a>
+<a href="blog-fitness.html">fitness <span>2</span></a>
+<a href="blog-games.html">games <span>3</span></a>
+<a href="blog-life.html">life <span>5</span></a>
+<a href="blog-linux.html">linux <span>3</span></a>
+<a href="blog-movies.html">movies <span>2</span></a>
+<a href="blog-music.html" class="on">music <span>1</span></a>
+<a href="blog-rants.html">rants <span>1</span></a>
+<a href="blog-security.html">security <span>1</span></a>
+<a href="blog-tech.html">tech <span>6</span></a>
+<a href="blog-thoughts.html">thoughts <span>3</span></a>
+</nav>
+
+<section class="year">
+<h2>2026</h2>
+<ol class="post-list">
+<li id="less-is-more"><time datetime="2026-11-07">Nov 7</time> <a class="title" href="blog/less-is-more.html">Less is more!</a> <span class="tags"><a class="tag" href="blog-life.html">life</a> <a class="tag" href="blog-music.html">music</a></span></li>
+</ol>
+</section>
+
+</main>
+
+<footer class="site">
+<div class="bar">
+<span>Rohit Chouhan</span>
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<a href="rss.xml">RSS</a>
+</nav>
+</div>
 </footer>
 
 </body>
-</html> 
+</html>

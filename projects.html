@@ -1,124 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>My Projects</title>
-<link rel='stylesheet' type='text/css' href='style.css'>
-<link rel="icon" type="image/x-icon" href="./pictures/favicon.ico">
-<meta charset="utf-8"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects %TITLE%middot; Rohit Chouhan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="pictures/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Rohit Chouhan's blog" href="rss.xml">
 </head>
 <body>
 
-<h1>My Projects</h1>
-<div style="text-align:center;display:block;font-size:15px">
-      <a href="./index.html">Home |</a> 
-      <a href="./projects.html">Projects |</a> 
-      <a href="./links.html">Useful Links |</a> 
-      <a href="./contact.html">Contact |</a> 
-      <a href="./chords/chords.html">Chords |</a> 
-      <a href="./pictures/resume.pdf">Resume |</a> 
-      <a href="https://github.com/rohitchouhan07">Github</a>
+<header class="site">
+<div class="bar">
+<a class="name" href="index.html">Rohit Chouhan</a>
+<nav>
+<a href="blog.html">Blog</a>
+<a href="projects.html">Projects</a>
+<a href="chords/chords.html">Chords</a>
+<a href="contact.html">Contact</a>
+<a href="pictures/resume.pdf">Resume</a>
+<a href="https://github.com/rohitchouhan07">GitHub</a>
+</nav>
 </div>
-<br>
+</header>
 
+<main>
+<header class="page-head">
+<h1>Projects</h1>
+<p class="lede">Research, systems programming, and small tools.</p>
+</header>
+
+<div class="cards">
+<div class="card wide">
+<p class="eyebrow">USENIX Security 2023</p>
 <h3>Binary instrumentation paper in USENIX Security 2023</h3>
-<p>
-During the master's at Stony Brook I worked in Secure Sytems lab of a new binary instrumentation technique
-that provides a robust and efficient technique for instrumenting binaries. Our work was published
-in USENIX Sec 23. You can find the paper <a href="https://www.usenix.org/system/files/usenixsecurity23-priyadarshan.pdf">
-here.</a>
+<p>During the master's at Stony Brook I worked in Secure Sytems lab of a new binary instrumentation technique that provides a robust and efficient technique for instrumenting binaries. Our work was published in USENIX Sec 23.</p>
+<a class="more" href="https://www.usenix.org/system/files/usenixsecurity23-priyadarshan.pdf">Read the paper &rarr;</a>
+</div>
 
-<br>
-<h3>CFI and shadow stacks (master's thesis)</h3>
-<p>
-For my master's thesis I worked on developing a novel shadow stack implementation that can be used to
-protect againts Control flow hijack attacks like ROP attacks that target the return address. You can
-read the thesis <a href="./pictures/thesis.pdf"> here.</a>
-<br>
+<div class="card wide">
+<p class="eyebrow">Master's thesis</p>
+<h3>CFI and shadow stacks</h3>
+<p>For my master's thesis I worked on developing a novel shadow stack implementation that can be used to protect againts Control flow hijack attacks like ROP attacks that target the return address.</p>
+<a class="more" href="./pictures/thesis.pdf">Read the thesis &rarr;</a>
+</div>
 
+<div class="card">
 <h3>ELF binary parser in Rust</h3>
-<p>
-As an exercise to learn Rust I am writing an ELF binary parser in Rust. Currently it only support parsing of
-header, program header and section header.
-<br>
-<a href="https://github.com/rohitchouhan07/dwarf">Link to the source</a>
+<p>As an exercise to learn Rust I am writing an ELF binary parser in Rust. Currently it only support parsing of header, program header and section header.</p>
+<a class="more" href="https://github.com/rohitchouhan07/dwarf">Source &rarr;</a>
+</div>
 
+<div class="card">
 <h3>Deal A Hand</h3>
-<p>A simple react app that deals a 5 card hand.
-<br>
-<a href="https://github.com/rohitchouhan07/deal-a-hand">Link to the source</a>
+<p>A simple react app that deals a 5 card hand.</p>
+<a class="more" href="https://github.com/rohitchouhan07/deal-a-hand">Source &rarr;</a>
+</div>
 
-
+<div class="card wide">
 <h3>Secure Trash Bin File System</h3>
-<p>
-This is a file system developed on top of WrapFS, which is a
-pass-through file system for Linux. This was developed as a kernel lodable module written in Linux
-kernel style C, when mounted for a particular directory it enables a trash-bin like functionality.
-Whenever a file is deleted it would encrypt it and move it to a trash folder. This is achieved by
-leveraging WrapFS’s concept of upper and lower level objects. VFS layer would think that WrapFS
-is the actual filesystem while the filesystem like Ext4 would think of WrapFS as the VFS layer.
-This added layer of indirecction allows us to add or modify the filesystem objects.
-<br>
+<p>This is a file system developed on top of WrapFS, which is a pass-through file system for Linux. This was developed as a kernel lodable module written in Linux kernel style C, when mounted for a particular directory it enables a trash-bin like functionality. Whenever a file is deleted it would encrypt it and move it to a trash folder. This is achieved by leveraging WrapFS’s concept of upper and lower level objects. VFS layer would think that WrapFS is the actual filesystem while the filesystem like Ext4 would think of WrapFS as the VFS layer. This added layer of indirecction allows us to add or modify the filesystem objects.</p>
+</div>
 
+<div class="card">
 <h3>Visualization Dashboard</h3>
-<p>
-Developed a data visualization dashboard using D3 Javascript library. It was used to analyze various development factors from United Nation datasets. The
-dashboard made use of bar chart, time series, choropleth, PCP and MDS.
-<br>
-<a href="https://youtu.be/HD2zMaoOItE">Link to the video</a>
+<p>Developed a data visualization dashboard using D3 Javascript library. It was used to analyze various development factors from United Nation datasets. The dashboard made use of bar chart, time series, choropleth, PCP and MDS.</p>
+<a class="more" href="https://youtu.be/HD2zMaoOItE">Video &rarr;</a>
+</div>
 
+<div class="card">
 <h3>Safex</h3>
-<p>
-It is a safe execution program that makes use of library interception to disallow any application to make direct system calls. Instead it sends out the system call information to a delegate process which then checks the system call parameters to a pre-defined policy according to which the system call is then made by the delegate process and the return value is sent back to the application making the system call, the system call parameters and file descriptors are passed between the library and the delegate process thought Unix domain socket.
-<br>
+<p>It is a safe execution program that makes use of library interception to disallow any application to make direct system calls. Instead it sends out the system call information to a delegate process which then checks the system call parameters to a pre-defined policy according to which the system call is then made by the delegate process and the return value is sent back to the application making the system call, the system call parameters and file descriptors are passed between the library and the delegate process thought Unix domain socket.</p>
+</div>
 
+<div class="card">
 <h3>url2file</h3>
-<p>
-A ptrace based utility that transparently  extends an application with the ability to handle urls, made use of ptrace as a mechanism to intercept system calls that are made to access and open a file, if the file name is a url then the file was downloaded to the system and then the the system calls were made to that downloaded file<br>
+<p>A ptrace based utility that transparently extends an application with the ability to handle urls, made use of ptrace as a mechanism to intercept system calls that are made to access and open a file, if the file name is a url then the file was downloaded to the system and then the the system calls were made to that downloaded file</p>
+</div>
 
+<div class="card">
 <h3>Some Chords</h3>
-<p>A website written to be simple and functional, written in plain ascii for portability. To go along with that
-a ncurses program written in C, which you can use from the link below.
-<br>
-<a href="https://github.com/rohitchouhan07/some_chords">Link to the source</a>
+<p>A website written to be simple and functional, written in plain ascii for portability. To go along with that a ncurses program written in C, which you can use from the link below.</p>
+<a class="more" href="https://github.com/rohitchouhan07/some_chords">Source &rarr;</a>
+</div>
+
+<div class="card">
 <h3>Chords</h3>
-<p>A simple program to print out common guitar chord shapes right in your
-terminal. Maybe posix compliant, I am not too sure about that.
-<br>
-<a href="https://github.com/rohitchouhan07/chords">Link to the source</a>
+<p>A simple program to print out common guitar chord shapes right in your terminal. Maybe posix compliant, I am not too sure about that.</p>
+<a class="more" href="https://github.com/rohitchouhan07/chords">Source &rarr;</a>
+</div>
 
+<div class="card">
 <h3>Phetch</h3>
-<p>A small little POSIX compliant shell script to print out useful/unuseful
-information in your terminal.
-<p>Will be expanding this till it's maturity to keep an eye on that!!
-<br>
-<a href="https://github.com/rohitchouhan07/phetch">Link to the source</a>
+<p>A small little POSIX compliant shell script to print out useful/unuseful information in your terminal.</p>
+<p>Will be expanding this till it's maturity to keep an eye on that!!</p>
+<a class="more" href="https://github.com/rohitchouhan07/phetch">Source &rarr;</a>
+</div>
 
+<div class="card wide">
 <h3>Intelligent Traffic Lights Using Reinforcement Learning</h3>
-<p>Distressed with the increasing traffic in my city, I decided to undertake a project that
-could have some value in the future. We Started off by conducting literature survey,
-soon to discover that there has been some solid work done in the field. We
-expanded our research to be more in line with the Indian Traffic conditions and the
-results we were able to achieve were significant. We achieved a 74% performance
-improvement over a standard traffic light.<br>
-<a href="https://github.com/rohitchouhan07/Deep-QLearning-Agent-for-Traffic-Signal-Control">Here is the link to the source</a></p>
+<p>Distressed with the increasing traffic in my city, I decided to undertake a project that could have some value in the future. We Started off by conducting literature survey, soon to discover that there has been some solid work done in the field. We expanded our research to be more in line with the Indian Traffic conditions and the results we were able to achieve were significant. We achieved a 74% performance improvement over a standard traffic light.</p>
+<a class="more" href="https://github.com/rohitchouhan07/Deep-QLearning-Agent-for-Traffic-Signal-Control">Source &rarr;</a>
+</div>
 
-
+<div class="card wide">
 <h3>Navigation Bar and Status bar customisation for Android</h3>
-<p>These are theme-ing apps that work alongside the Substratum theme engine for
-Android to change and customize navigation and status bar of an android device.
-I made them possible using guides from the theme community, Android Studio,
-GIMP, Adobe Illustrator and JAVA.
-The Apps are called “[Substratum] Navigate theme” and “[Substratum] Status
-theme”.
-“Navigate” theme has crossed 300K downloads on Google Play Store.<br>
-<a href="https://play.google.com/store/apps/details?id=com.rc.navigate&hl=en_IN">Link to play store</a></p>
+<p>These are theme-ing apps that work alongside the Substratum theme engine for Android to change and customize navigation and status bar of an android device. I made them possible using guides from the theme community, Android Studio, GIMP, Adobe Illustrator and JAVA. The Apps are called “[Substratum] Navigate theme” and “[Substratum] Status theme”. “Navigate” theme has crossed 300K downloads on Google Play Store.</p>
+<a class="more" href="https://play.google.com/store/apps/details?id=com.rc.navigate&amp;hl=en_IN">Play Store &rarr;</a>
+</div>
+</div>
 
-<footer style="font-size:14px;">
-    <a href="index.html"><img src="pictures/footer-home.svg" alt="Home" title="Return to main page"> HOME</a> &mdash;
-    <a href="contact.html"><img src="pictures/email.svg" alt="Contact" title="How to contact me"> CONTACT</a> &mdash;
-    <a href="blog.html"><img src="pictures/blog.svg" alt="Blog" title="Blog"> BLOG</a> 
-    <!-- <a href="rss.xml"><img src="pictures/rss.svg" alt="RSS" title="Subscribe to my RSS feed for updates."> RSS</a> -->
+</main>
+
+<footer class="site">
+<div class="bar">
+<span>Rohit Chouhan</span>
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<a href="rss.xml">RSS</a>
+</nav>
+</div>
 </footer>
 
 </body>
-</html> 
+</html>
