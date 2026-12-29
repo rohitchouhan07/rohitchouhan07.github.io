@@ -5,6 +5,21 @@
 <link>https://rohitchouhan07.github.io/blog.html</link>
 <description>Thoughts on various things</description>
 <item>
+<title>The edge case dilemma</title>
+<link>https://rohitchouhan07.github.io/blog/the-edge-case-dilemma.html</link>
+<guid>https://rohitchouhan07.github.io/blog.html#the-edge-case-dilemma</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<category>thoughts</category>
+<description><![CDATA[<p>What Is the Best Way to Deal with Edge Cases?</p>
+<p>An edge case can be defined as an event with a less than 1 percent chance of happening, like having your baggage lost or stolen on a flight. Should you buy the $10 insurance that covers it? Should you get the three-year extended warranty on a beard trimmer when it is only $5? The probability of the trimmer breaking and you remembering that you have a warranty is less than 1 percent. But the cost is small enough that people often end up paying for it.</p>
+<p>You have to give kudos to the psychologists here. They studied our primal brains and figured out how to trick us into buying more stuff.</p>
+<p>There is a related pattern, where people optimize their choices and decisions for the edge case. It is not always their fault, as the economy and the environment sometimes push them in that direction. Cars are a good example. A truck is a great utility vehicle if you use that utility more than 10 percent of the time. Buying one just because you want to be able to bring home a big piece of furniture or a TV once a year is a classic example of optimizing for the edge case.</p>
+<p>In my opinion, this is not the best move, because a truck compromises on almost everything else: aerodynamics, comfort, fuel efficiency, purchase cost, and more. Advertisements may convince you that you will need the truck bed more often than you actually do.</p>
+<p>That said, some edge cases are worth covering. Health insurance and house insurance are good examples. A serious illness or a house fire may be unlikely in any given year, but either one could ruin you financially. A broken trimmer or a lost suitcase will not. The question to ask is not just "How likely is this?" but also "Could I recover if it happened?"</p>
+<p>That's why it is important to know about this phenomenon. Cover the edge cases you could not recover from, and for everything else, step back and optimize for the average case.</p>
+]]></description>
+</item>
+<item>
 <title>Value is a feature</title>
 <link>https://rohitchouhan07.github.io/blog/value-is-a-feature.html</link>
 <guid>https://rohitchouhan07.github.io/blog.html#value-is-a-feature</guid>
